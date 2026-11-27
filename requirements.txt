@@ -1,0 +1,15 @@
+streamlit
+sentence-transformers==5.1.2
+transformers==4.57.6
+accelerate
+torch
+numpy
+faiss-cpu
+rank-bm25
+pymupdf
+tqdm
+pillow
+pytesseract
+google-api-python-client
+google-auth
+google-auth-httplib2
